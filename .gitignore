@@ -1,0 +1,6 @@
+#all hidden files and dirs
+.*
+#hidden files of IDE
+.idea/
+#except file .gitignore
+!.gitignore
